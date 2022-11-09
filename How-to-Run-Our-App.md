@@ -17,8 +17,10 @@ cd first-maps
 ```bash
 yarn install
 ```
-4. Run the app.
+4. Rename `.env.example` to `.env.local` and fill out all of the relevant information.
+
+5. Run the app.
 ```bash
 yarn dev
 ```
-5. In a web browser, visit the URL by going to [http://localhost:3000/](http://localhost:3000/).
+6. In a web browser, visit the URL by going to [http://localhost:3000/](http://localhost:3000/).
