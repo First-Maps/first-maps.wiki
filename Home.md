@@ -32,4 +32,4 @@ Our app uses industry standard NextAuth to ensure the safety of our users.
 The explore pages allow users to look at all the individual locations from a single page. The locations can also be viewed by their individual categories.     
 
 ### Visit The Site Here
-<a href="https://www.firstmaps.online"/>First Maps Website</a>
+https://www.firstmaps.online
