@@ -21,7 +21,7 @@ The home page is a map with marked locations of interests. These markers represe
 ### Login
 ![login](https://user-images.githubusercontent.com/89231041/199610101-6eaf35ac-5c9d-40c6-b728-96792de9257a.png)
 <br>
-Our app uses industry standard NextAuth to ensure the safety of our users. 
+Our app uses industry standard NextAuth to ensure the safety of our users.     
 
 
 ### Map
@@ -29,7 +29,7 @@ Our app uses industry standard NextAuth to ensure the safety of our users.
 
 ### Explore
 ![explore](https://user-images.githubusercontent.com/89231041/199610729-e8e9da10-25c5-4d97-a63a-0f3e4b5a0d2d.png)
-The explore pages allow users to look at all the individual locations from a single page. The locations can also be viewed by their individual categories. 
+The explore pages allow users to look at all the individual locations from a single page. The locations can also be viewed by their individual categories.     
 
 ### Visit The Site Here
-<a href="https://www.firstmaps.online/" />First Maps Website</a>
+<a href="https://www.firstmaps.online"/>First Maps Website</a>
