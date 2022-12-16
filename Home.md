@@ -20,7 +20,8 @@ Our app uses industry standard NextAuth to ensure the safety of our users.
 
 
 ### Map
-![map](https://user-images.githubusercontent.com/89231041/199608680-1c57f59b-e989-4ace-8a98-62373c3248b3.png)<br>    
+![map](https://user-images.githubusercontent.com/89231041/199608680-1c57f59b-e989-4ace-8a98-62373c3248b3.png)<br>  
+Our map is one way to allow users to look at individual locations based on location. More locations can be added thanks to the Contributions page.  
 
 ### Explore
 ![explore](https://user-images.githubusercontent.com/89231041/199610729-e8e9da10-25c5-4d97-a63a-0f3e4b5a0d2d.png)
