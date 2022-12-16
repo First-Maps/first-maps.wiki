@@ -1,5 +1,3 @@
-![First Maps Logo](https://imgur.com/a/3U7Km8f)
-
 ## What is First Maps?
 
 First Maps is an interactive resource for indigenous community members and the general public to establish and strengthen connections in the spheres of culture, art and tourism.
