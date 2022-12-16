@@ -1,7 +1,4 @@
-<div align="center" margin-bottom="1rem" margin-top="1rem" >
- <img alt="logo" src="https://user-images.githubusercontent.com/42953867/200856199-db542e68-c1d1-4c0d-b848-92c728f5e567.png" width="300">
- <h1>First Maps Wiki</h1>
-</div>
+![First Maps Logo](https://imgur.com/a/3U7Km8f)
 
 ## What is First Maps?
 
